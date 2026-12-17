@@ -1,0 +1,22 @@
+Info: Processing symbol 'AE1:TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm'.
+Info: Processing symbol 'BT1:Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical'.
+Info: Processing symbol 'C1:Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm'.
+Info: Processing symbol 'C2:Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm'.
+Info: Processing symbol 'C3:Capacitor_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm'.
+Info: Processing symbol 'L1:Inductor_THT:L_Axial_L9.5mm_D4.0mm_P12.70mm_Horizontal_Fastron_SMCC'.
+Info: Processing symbol 'MK1:Sensor_Audio:CUI_CMC-4013-SMT'.
+Info: Processing symbol 'Q1:Package_TO_SOT_THT:TO-92_Inline'.
+Info: Processing symbol 'R1:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'R2:Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal'.
+Info: Processing symbol 'VC1:Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm'.
+Changed AE1 footprint from 'TestPoint:TestPoint_2Pads_Pitch2.54mm_Drill0.8mm' to 'TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm'.
+Updated AE1 fields.
+Removed AE1 'exclude from BOM' fabrication attribute.
+Removed AE1 'exclude from position files' fabrication attribute.
+Updated AE1 unit metadata.
+Changed VC1 footprint from 'Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical' to 'Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm'.
+Updated VC1 fields.
+Updated VC1 unit metadata.
+
+
+Info: Total warnings: 0, errors: 0.
